@@ -8,6 +8,7 @@ import {
   Download,
 } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedButton";
+import profilePhoto from "../assets/Duniya.jpg";
 
 const skills = [
   "React",
@@ -29,11 +30,6 @@ export const Hero = () => {
     <section className="relative min-h-screen flex items-center overflow-hidden">
       {/* Bg */}
       <div className="absolute inset-0">
-        <img
-          src="/hero-bg.jpg"
-          alt="Hero image"
-          className="w-full h-full object-cover opacity-40"
-        />
         <div className="absolute inset-0 bg-linear-to-b from-background/20 via-background/80 to-background" />
       </div>
 
@@ -115,7 +111,7 @@ export const Hero = () => {
             </div>
           </div>
           {/* Right Column - Profile Image */}
-          <div className="relatice animate-fade-in animation-delay-300">
+          <div className="relative animate-fade-in animation-delay-300">
             {/* Profile Image */}
             <div className="relative max-w-md mx-auto">
               <div
@@ -126,9 +122,9 @@ export const Hero = () => {
               />
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
-                  src="/src/assets/Duniya.jpg"
-                  alt="Nadim Mahmud"
-                  className="w-full aspect-4/5 object-cover rounded-2xl"
+                  src={profilePhoto}
+                  alt="Duniya Minhaj"
+                  className="w-full aspect-4/5 object-cover object-top rounded-2xl"
                 />
 
                 {/* Floating Badge */}
